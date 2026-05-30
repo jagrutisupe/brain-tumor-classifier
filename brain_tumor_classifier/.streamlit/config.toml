@@ -1,0 +1,24 @@
+[server]
+# Server configuration
+runOnSave = false
+headless = false
+port = 8501
+# Use polling for better Windows compatibility
+fileWatcherType = "poll"
+
+[browser]
+# Browser settings
+gatherUsageStats = false
+
+[runner]
+# Runner settings for better performance
+fastReruns = true
+magicEnabled = true
+
+[client]
+# Client settings
+showErrorDetails = true
+
+
+
+

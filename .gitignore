@@ -1,0 +1,6 @@
+brain_tumor_classifier/dataset/
+brain_tumor_classifier/outputs/
+brain_tumor_classifier/results/
+brain_tumor_classifier/__pycache__/
+*.pyc
+.vscode/
